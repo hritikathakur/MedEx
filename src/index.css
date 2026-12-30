@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --medex-bg-main: #f5f7f5;
+  --medex-bg-sidebar: #eaf0ed;
+  --medex-bg-secondary: #edf3f5;
+  --medex-bg-card: #ffffff;
+  --medex-brand-primary: #0f5554;
+  --medex-brand-secondary: #267b76;
+  --medex-pastel-sage: #e5f2ef;
+  --medex-pastel-blue: #dceaf7;
+  --medex-pastel-lavender: #eee8f8;
+  --medex-pastel-peach: #f8ede5;
+  --medex-pastel-mint: #d9ede9;
+  --medex-pastel-yellow: #f7f1dd;
+  --medex-text-primary: #253746;
+  --medex-text-secondary: #687781;
+  --medex-text-muted: #89969b;
+  --medex-border: #dfe7e4;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--medex-bg-main);
+    color: var(--medex-text-primary);
+  }
+
+  body {
+    @apply bg-surface-canvas text-ink-primary antialiased;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/40 focus-visible:ring-offset-1;
+  }
+}
+
+/* Refined custom scrollbars aligned with MedEx palette */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(104, 119, 129, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(15, 85, 84, 0.45);
+}
